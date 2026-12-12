@@ -1,5 +1,7 @@
 # Ralph Loop Governor
 
+[Vogal development guide](../README.md#development-commands)
+
 This document defines a repeatable workflow for using Claude Ralph Loop as a long-running implementation engine while Codex acts as architect, reviewer, correction writer, and final gatekeeper.
 
 ## Start From Codex
