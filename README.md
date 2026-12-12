@@ -1,6 +1,9 @@
-# Vogal
+# `vogal`
+
+> search PDF collections and ask questions across a workspace
 
 Vogal is a workspace-aware document intelligence platform for teams that store PDFs and need fast semantic retrieval. It combines document ingestion, vector indexing, and conversational search in a single monorepo with a Fastify/tRPC API and a React/Vite console.
+
 
 ## What is Vogal
 
@@ -8,6 +11,7 @@ Vogal is a workspace-aware document intelligence platform for teams that store P
 - **Indexing**: generate embeddings and persist chunk vectors in Qdrant.
 - **Retrieval**: search and chat over indexed documents with workspace boundaries.
 - **Orchestration**: optional AI planning and tool-calling surfaces for chat workflows.
+
 
 ## Architecture
 
@@ -20,12 +24,14 @@ docs/            Operational documentation and project handbooks
 .claude/         Claude command and reviewer assets
 ```
 
+
 ## Requirements
 
 - Node.js 24.x (via Devbox / `devbox.json`)
 - pnpm 11.x (via Corepack)
 - Docker-compatible runtime for local services
 - OpenAI API key for embeddings, text processing, and chat
+
 
 ## Quickstart
 
@@ -47,7 +53,8 @@ After both services are running:
 - Frontend UI: `http://localhost:5173`
 - Health endpoint: `http://localhost:3000/health`
 
-## Local Infrastructure
+
+## Local infrastructure
 
 The backend stack is defined in `apps/backend/docker-compose.yml` and configured through `apps/backend/.env`.
 
@@ -58,7 +65,8 @@ Qdrant     localhost:16333
 MiniStack  localhost:4566
 ```
 
-## Development Commands
+
+## Development commands
 
 ```bash
 pnpm --filter @c3-oss/vogal-backend start
@@ -77,6 +85,7 @@ pnpm turbo run build
 
 Use `just --list` for repo-local aliases and workflow shorthands.
 
+
 ## Docs
 
 Backend-specific references live in `apps/backend/README.md` and the handbook:
@@ -87,7 +96,8 @@ Backend-specific references live in `apps/backend/README.md` and the handbook:
 - `apps/backend/handbook/api-reference.md`
 - `docs/ralph-loop-governor.md`
 
-## Agent Workflow Layer
+
+## Agent workflow layer
 
 This repository ships with governance and execution assets under `.codex/` and `.claude/`:
 
@@ -95,11 +105,13 @@ This repository ships with governance and execution assets under `.codex/` and `
 - reviewer agents
 - reusable prompts and commit/push helpers
 
-## Operational Notes
+
+## Operational notes
 
 - Keep secrets in local `.env` files only (already ignored).
 - Generated runtime artifacts (including `apps/backend/.volumes/`) should stay out of git.
 - Biome is pinned by shared config and currently remains on v1-compatible alignment.
+
 
 ## License
 
@@ -111,6 +123,6 @@ you like with this project! [`^C ^V`][kopimi]
 [![License][cc-shield]][cc-url]
 
 [me]: https://github.com/upsetbit
-[cc-shield]: https://forthebadge.com/images/badges/cc-0.svg
-[cc-url]: http://creativecommons.org/publicdomain/zero/1.0
+[cc-shield]: .github/assets/cc-0.svg
+[cc-url]: https://creativecommons.org/publicdomain/zero/1.0/
 [kopimi]: https://kopimi.com

@@ -1,4 +1,4 @@
-# @c3-oss/vogal-backend
+# `@c3-oss/vogal-backend`
 
 Fastify/tRPC backend for Vogal, a Retrieval-Augmented Generation system for PDF documents. It manages users, workspaces, uploads, document processing, vector search, and chat over indexed knowledge.
 
