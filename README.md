@@ -20,8 +20,9 @@ apps/backend/    Fastify + tRPC API (Drizzle/Postgres, Qdrant, Redis, storage, O
 apps/frontend/   React 19 + Vite + Tailwind UI consumed from backend tRPC contracts
 packages/        Shared helpers and reusable components
 docs/            Operational documentation and project handbooks
-.codex/          Codex agent workflows and Ralph Loop governance assets
-.claude/         Claude command and reviewer assets
+.agents/         Shared Ralph Loop roles, skills and prompts
+.codex/          Codex role definitions and concurrency settings
+.claude/         Claude commands, role definitions and skill symlink
 ```
 
 
@@ -99,11 +100,10 @@ Backend-specific references live in `apps/backend/README.md` and the handbook:
 
 ## Agent workflow layer
 
-This repository ships with governance and execution assets under `.codex/` and `.claude/`:
-
-- governed implementation loops
-- reviewer agents
-- reusable prompts and commit/push helpers
+[Ralph Loop Governor](docs/ralph-loop-governor.md) coordinates implementation and review.
+Codex and Claude Code use the same specialist instructions, workflow skills and
+prompt templates in `.agents/`. See [Agent Assets](AGENTS.md#agent-assets) for
+the native entry points and editing guidance.
 
 
 ## Operational notes

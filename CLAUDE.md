@@ -40,16 +40,9 @@ pnpm --filter @c3-oss/vogal-frontend lint
 
 ## Claude and Agent Workflows
 
-Ralph Loop Governor assets are present in this repo:
+Claude Code loads shared roles from `.agents/agents/` through the native definitions in `.claude/agents/`. Keep names and descriptions aligned with the shared roles and `.codex/agents/`.
 
-- `.claude/agents`: Claude subagents.
-- `.claude/commands`: Claude command prompts already maintained by the project.
-- `.codex/agents`: Codex subagents.
-- `.codex/skills`: Codex workflow skills.
-- `.codex/prompts`: reusable prompt templates.
-- `docs/ralph-loop-governor.md`: imported Ralph workflow documentation.
-
-When updating workflow instructions, keep Claude and Codex assets semantically aligned. Do not duplicate a Codex skill into a Claude-only location unless the target tool needs a different file format.
+The `.claude/skills` symlink points to `.agents/skills/`. Keep Claude commands in `.claude/commands/` and reusable prompts in `.agents/prompts/`. See [Ralph Loop Governor](docs/ralph-loop-governor.md) for the execution and review workflow.
 
 ## Architecture
 
