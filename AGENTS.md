@@ -56,15 +56,15 @@ Vitest powers unit and integration coverage. Prefer specs beside implementations
 
 ## Agent Assets
 
-This repository includes agent workflow assets imported from Ralph Loop Governor:
+Edit Ralph Loop Governor workflows in their shared locations.
 
-- `.codex/skills`: Codex skills for planning, execution loops, review, sync, and validation workflows.
-- `.codex/agents`: Codex subagent definitions.
-- `.codex/prompts`: reusable prompt templates.
-- `.claude/agents`: Claude-compatible agent definitions.
-- `docs/ralph-loop-governor.md`: overview and operational notes for the Ralph loop workflow.
+- `.agents/agents/` holds specialist instructions. The native definitions in `.codex/agents/` and `.claude/agents/` load the matching role from the repository root.
+- Codex discovers `.agents/skills/` directly. Claude Code uses the `.claude/skills` symlink.
+- `.agents/prompts/` holds reusable kickoff, slicing, correction and review prompts.
+- `.codex/config.toml` enables agents with two concurrent threads per session.
+- [Ralph Loop Governor](docs/ralph-loop-governor.md) describes the workflow and gates.
 
-When editing agent instructions, keep `AGENTS.md`, `CLAUDE.md`, `.codex/skills`, and `.claude/agents` aligned. Prefer updating the source instruction file and syncing rather than hand-maintaining divergent copies.
+Keep role names and descriptions aligned across both clients. Use `sync-claude-md` to check whether changes affect `CLAUDE.md`.
 
 ## Commit and PR Guidelines
 
