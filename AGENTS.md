@@ -66,6 +66,13 @@ Edit Ralph Loop Governor workflows in their shared locations.
 
 Keep role names and descriptions aligned across both clients. Use `sync-claude-md` to check whether changes affect `CLAUDE.md`.
 
+## Issues, pull requests and the board
+
+Use the [`project-board`](.agents/skills/project-board/SKILL.md) skill when work
+is asked for, found, started, blocked, handed over or finished. It has the
+format of issues and pull requests, the labels and the cards on the board named
+in `.github/board`. Merge only when the owner says so explicitly.
+
 ## Commit and PR Guidelines
 
 Commits follow Conventional Commits with scoped messages, for example `feat(backend): add document search filter` or `chore(workspace): update dependencies`. Use scopes that map to workspace folders where practical. PRs should describe user-facing impact, schema/env changes, linked issues, validation output, and screenshots for UI changes.
